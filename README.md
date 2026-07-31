@@ -1,4 +1,6 @@
-# Kubernetes Microservices Platform — GitOps | Terraform | GitHub Actions | Helm | Prometheus & Grafana on AWS EKS
+# Kubernetes GitOps Platform with Terraform
+
+**AWS EKS · Terraform · GitHub Actions · Helm · ArgoCD · Prometheus & Grafana**
 
 A complete, production-style cloud-native platform built from scratch using Kubernetes, GitOps, and Infrastructure as Code. This project demonstrates a full end-to-end DevOps workflow — from writing code locally to automated deployment on AWS using industry-standard tooling.
 
@@ -17,7 +19,7 @@ The entire AWS infrastructure is provisioned with Terraform, applications are pa
 This monorepo contains three components, each representing a separate concern:
 
 ```
-cloud-native-platform/
+Kubernetes-GitOps-Platform-with-Terraform/
 ├── app-repo/                        ← Microservices source code + CI pipeline
 │   ├── user-service/
 │   │   ├── src/
@@ -199,8 +201,8 @@ You also need:
 #### Step 1 — Clone and run locally
 
 ```bash
-git clone https://github.com/Prathamesh535/Kubernetes-AWS-GitOps-Grafana-IaC-Platform.git
-cd Kubernetes-AWS-GitOps-Grafana-IaC-Platform/app-repo
+git clone https://github.com/Prathamesh535/Kubernetes-GitOps-Platform-with-Terraform.git
+cd Kubernetes-GitOps-Platform-with-Terraform/app-repo
 
 # Install dependencies for all services
 cd user-service    && npm install && cd ..
